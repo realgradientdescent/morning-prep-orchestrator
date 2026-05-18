@@ -1,0 +1,4 @@
+[
+  {"id": "L-101", "title": "Fix customer onboarding blocker", "priority": 1, "state": "In Progress", "due_in_days": 0},
+  {"id": "L-102", "title": "Refine analytics dashboard copy", "priority": 3, "state": "Todo", "due_in_days": 4}
+]

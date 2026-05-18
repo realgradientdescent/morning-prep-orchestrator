@@ -1,0 +1,34 @@
+timezone = "America/Chicago"
+owner_name = "Pradeep"
+output_path = "output/morning-brief.md"
+
+[gmail]
+enabled = true
+mode = "fixtures"
+lookback_hours = 36
+max_messages = 10
+token_path = "/opt/data/google_token.json"
+
+[calendar]
+enabled = true
+mode = "fixtures"
+window_hours = 14
+token_path = "/opt/data/google_token.json"
+
+[notes]
+enabled = true
+mode = "fixtures"
+notes_glob = "tests/fixtures/notes/*.md"
+max_notes = 5
+
+[slack]
+enabled = false
+mode = "api"
+bot_token_env = "SLACK_BOT_TOKEN"
+channels = []
+
+[linear]
+enabled = false
+mode = "api"
+api_key_env = "LINEAR_API_KEY"
+team_ids = []

@@ -1,0 +1,5 @@
+[
+  {"id": "m1", "from": "alice@example.com", "subject": "Need revised deck before 11am", "snippet": "Can you send the final version before our partner call?", "unread": true, "hours_ago": 2},
+  {"id": "m2", "from": "ops@example.com", "subject": "Invoice issue blocks onboarding", "snippet": "Customer cannot proceed until billing is fixed.", "unread": true, "hours_ago": 5},
+  {"id": "m3", "from": "newsletter@example.com", "subject": "Weekly roundup", "snippet": "News and links", "unread": false, "hours_ago": 3}
+]

@@ -1,0 +1,4 @@
+[
+  {"id": "e1", "title": "Partner sync", "start_in_hours": 3, "attendees": ["Alice", "Ben"], "location": "Zoom"},
+  {"id": "e2", "title": "Internal roadmap review", "start_in_hours": 7, "attendees": ["Team"], "location": "Room A"}
+]
